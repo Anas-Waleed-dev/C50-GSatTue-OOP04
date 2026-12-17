@@ -37,6 +37,8 @@
             /*
              * No, it does not support multiple class inheritance A class can inherit from only one abstract or concrete class,  and a class can implement multiple interfaces at the same time.
              */
+
+
             #endregion
 
             #endregion
